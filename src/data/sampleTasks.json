@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "title": "Design the layout of the todo dashboard",
+    "description": "visualise how the UI should look like along wtih the functionalities I have to provide",
+    "status": "Completed",
+    "dueDate": "2025-11-26"
+  },
+  {
+    "id": 2,
+    "title": "Start building the basic building block",
+    "description": "Develeoped the basic task form, tassk card, task filters components and added the functionality",
+    "status": "Completed",
+    "dueDate": "2025-11-26"
+  },
+  {
+    "id": 3,
+    "title": "Use context for sharing Task's data ",
+    "description": "re-write the logic using context",
+    "status": "Completed",
+    "dueDate": "2025-11-27"
+  },
+  {
+    "id": 4,
+    "title": "Add More Advancements/Styling",
+    "description": "DArk/Light Mode could be implemented, styling could be made better",
+    "status": "Pending",
+    "dueDate": "2025-11-30"
+  },
+  {
+    "id": 5,
+    "title": "Review this and schedule interview",
+    "description": "Grill the candidate with advanced JS, React Concepts and question why he chose this over that.",
+    "status": "In Progress",
+    "dueDate": "2025-12-5"
+  },
+  {
+    "id": 6,
+    "title": "You can delete this task to check !!",
+    "description": "Try deleting this task and check by closing the tab and again loading the page. Note, cannot recover once deleted",
+    "status": "Pending",
+    "dueDate": "2025-12-5"
+  }, 
+  {
+    "id": 7,
+    "title": "Try deleting/updating the local Storage by Inspect --> Web Tools",
+    "description": "And you will see changes reflected on the screen on refreshing the page!! ",
+    "status": "In Progress",
+    "dueDate": "2025-12-5"
+  }
+]
